@@ -16,6 +16,6 @@
 
 [Banco de Dados](Banco_de_Dados)
 
-[Metodologia Scrum](Scrum)
+[Metodologia Scrum](Metodologia_Scrum)
 
 [Glossário e Bibliografia](Glossário_e_Bibliografia)  
