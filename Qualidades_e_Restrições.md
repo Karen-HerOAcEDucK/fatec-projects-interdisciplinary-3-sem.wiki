@@ -1,3 +1,3 @@
 # Atributos de Qualidade
 
-# Restrição
+# Restrições
