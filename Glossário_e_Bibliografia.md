@@ -2,6 +2,8 @@
 
 - OMS: Organização Mundial da Saúde;
 - SUS: Sistema Único de Saúde;
+- IPEA: Instituto de Pesquisa Econômica Aplicada;
+- IBGE: 
 
 # Referências:
 
