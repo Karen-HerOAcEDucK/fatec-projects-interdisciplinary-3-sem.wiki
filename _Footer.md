@@ -1,4 +1,3 @@
-# Introdução
 
  Atualmente o mundo se encontra em combate à pandemia do Coronavírus, no entanto, essa guerra expôs ainda mais os problemas de saúde pública presentes no Brasil. Isso porque, nunca se teve tantos indivíduos internados simultaneamente. Mesmo com um maior investimento financeiro governamental, a situação crítica da saúde pública se intensificou, agravando situações como a superlotação de hospitais, onde os leitos já não são suficientes, a falta mundial de insumos hospitalares e estruturas especializadas, o que causa diagnósticos imprecisos, fazendo com que muitos indivíduos mesmo sem condições, recorram à planos privados de saúde, para que tenham atendimentos mais eficazes e ágeis. Uma pesquisa realizada pelo Sistema de Indicadores de Percepção Social (SIPS) mostrou que 39,8% dos entrevistados contrataram um plano de saúde por conta do período de espera do Sistema Único de Saúde (SUS).
 
