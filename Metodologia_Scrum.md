@@ -27,4 +27,4 @@ Jamile – Atuou como designer gráfica, criando toda a interface das telas do s
 
 Jonatas – Atuou como desenvolvedor front-end, criando as interfaces gráficas da aplicação utilizando o framework VueJS, além de também criar os diagramas necessários para o projeto.
 
-Karen – Atuou como desenvolvedora back-end e product owner, organizando as demandas de desenvolvimento, criando a arquitetura do sistema e desenvolvendo-o usando o framework CodeIgniter 4, além de também criar o banco de dados relacional para a aplicação.
+Karen – Atuou como desenvolvedora back-end e product owner, organizando as demandas de desenvolvimento, criando a arquitetura do sistema e desenvolvendo-o usando o framework CodeIgniter 3, além de também criar o banco de dados relacional para a aplicação.
