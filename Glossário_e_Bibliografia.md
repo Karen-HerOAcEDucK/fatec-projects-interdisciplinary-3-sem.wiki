@@ -48,6 +48,6 @@ News and media  - inipagi (Freepik): https://www.freepik.com/free-vector/news-me
 
    - https://www.freepik.com/free-vector/hand-checking-box-document-flat-vector-illustration-man-businessman-signing-contract-voting-election-filling-out-ballot-with-red-pen-form-application-document-concept_26921794.htm ;
 
--Illustration of a checklist clipboard: 
+- Illustration of a checklist clipboard: 
 
    - https://www.freepik.com/free-vector/illustration-checklist-clipboard_3232517.htm .
