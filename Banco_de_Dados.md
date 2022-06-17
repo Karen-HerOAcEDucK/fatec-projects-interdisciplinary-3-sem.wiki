@@ -7,3 +7,13 @@
 # Modelagem
 
 O banco de dados consiste em 4 grandes tabelas, sendo a central de toda a estrutura, a tabela de usuários. Sua construção é simples, porém seus relacionamentos entre as tabelas são indispensáveis, fazendo com que todos os dados estejam interligados de forma inteligente, permitindo que a aplicação fique rápida sem a necessidade de trazer grandes estruturas de dados para uma aplicação que visa a simplicidade.
+
+As tabelas que compõem o banco de dados são:
+
+- Users;
+
+- Historic;
+
+- Diagnostic;
+
+- Symptom.
