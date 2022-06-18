@@ -26,7 +26,7 @@ Diagrama de Sequência de Recuperação de Senha. Expõe os procedimentos intern
 
 - Histórico
 
-# Diagrama 
+![Diagrama de Atividade de Histórico](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Imagens/Diagrama%20de%20Sequ%C3%AAncia%20de%20Hist%C3%B3rico.png) 
 
 Diagrama de Atividade do Histórico. Ilustra as operações realizadas pelo usuário ao longo do tempo, nos momentos em que o mesmo gera pré-diagnósticos.
 
