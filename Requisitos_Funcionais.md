@@ -8,7 +8,7 @@ Diagrama de Casos de Uso. Explica as funcionalidades que o usuário pode acessar
 
 - Sequência de Cadastro e Login
 
-# Diagrama
+! [Diagrama de Sequência LoginCadastro](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Imagens/Diagrama%20de%20Sequ%C3%AAncia%20LoginCadastro.png)
 
 Diagrama de Sequência de Cadastro e Login. Exemplifica os procedimentos necessários para a execução de cadastro e login.
 
