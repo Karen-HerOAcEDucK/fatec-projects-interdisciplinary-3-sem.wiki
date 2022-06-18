@@ -32,4 +32,4 @@ Diagrama de Atividade do Histórico. Ilustra as operações realizadas pelo usu�
 
 - Diagnóstico
 
-O Pré-diagnóstico é fornecido através da utilização de uma API, a qual necessita de informações sintomáticas, que serão previamente fornecidas pelo usuário, para sua execução.
+O Pré-diagnóstico é fornecido através da utilização de uma API, a qual necessita de informações, que serão previamente fornecidas pelo usuário, para sua execução.
