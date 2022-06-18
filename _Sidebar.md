@@ -14,6 +14,8 @@
 
 [Requisitos de Interface](Requisitos_de_Interface)
 
+[Design Gráfico](Design_Gráfico)
+
 [Banco de Dados](Banco_de_Dados)
 
 [Metodologia Scrum](Metodologia_Scrum)
