@@ -17,3 +17,5 @@ As tabelas que compõem o banco de dados são:
 - Diagnostic;
 
 - Symptom.
+
+![Modelagem do Banco de Dados](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Banco%20de%20Dados.jpg)
