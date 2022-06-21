@@ -2,7 +2,7 @@
 
 - Casos de Uso 
 
-# Diagrama
+![Diagrama de Casos de Uso](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Imagens/Diagrama%20de%20caso%20de%20uso.png)
 
 Diagrama de Casos de Uso. Explica as funcionalidades que o usuário pode acessar no sistema.
 
