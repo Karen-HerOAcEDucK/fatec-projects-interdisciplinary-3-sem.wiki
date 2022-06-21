@@ -6,9 +6,9 @@ Durante a construção do projeto visamos a compatibilidade entre o sistema e o 
 
 - Cadastro/Perfil
 
-# Tela Cadastro
+![Cadastro](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Cadastro-Perfil/Cadastro.png)
 
-# Tela Perfil
+![Perfil](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Cadastro-Perfil/Perfil.png)
 
 Em ambas as telas o usuário terá a opção de inserir/modificar suas informações pessoais, sendo de extrema importância a atualização das mesmas.
 
