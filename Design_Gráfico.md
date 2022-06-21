@@ -14,46 +14,46 @@ Em ambas as telas o usuário terá a opção de inserir/modificar suas informaç
 
 - Login/Redefinição de Senha
 
-# Tela Login
+![Login](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Login-Recuperar%20Senha/Login.png)
 
-# Tela Redefinição de Senha
+![Redefinição de Senha](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Login-Recuperar%20Senha/Recuperar%20Senha.png)
 
 Essas telas são essenciais para adentrar o sistema e usufruir do mesmo, além de serem complementares.
 
 - Home/Notícias/Histórico
 
-# Tela Home
+![Home](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Home-Not%C3%ADcias-Hist%C3%B3rico/Home.png)
 
-# Tela Notícias 
+![Notícias](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Home-Not%C3%ADcias-Hist%C3%B3rico/Not%C3%ADcias.png) 
 
-# Tela Histórico
+![Histórico](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Home-Not%C3%ADcias-Hist%C3%B3rico/Hist%C3%B3rico.png)
 
 Todas as telas apresentadas são complementares e estão em torno da tela "Diagnóstico". À partir da tela "Home", o usuário entende a proposta de nosso site e identifica suas funcionalidades, como a tela de "Notícias" e a tela de "Histórico" de diagnósticos.
 
 - Diagnóstico/Resultado Diagnóstico
 
-# Tela Diagnóstico
+![Diagnóstico](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Diagn%C3%B3stico-Resultado%20Diagn%C3%B3stico/Diagn%C3%B3stico.png)
 
-# Tela Resultado de Diagnóstico
+![Resultado de Diagnóstico](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Diagn%C3%B3stico-Resultado%20Diagn%C3%B3stico/Resultado%20Diagn%C3%B3stico.png)
 
 São as telas de principal funcionalidades, pois o Pré-Diagnóstico será baseado e fornecido nessas telas. As informações para baseamento do pré-diagnóstico sem validação médica é realizado de acordo com os sintomas fornecidos pelo usuário. Essas telas podem te redirecionar para as telas de notícias e de histórico.
 
 - Institucional/FAQ
 
-# Tela Institucional
+![Institucional](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Institucional-FAQ/Institutional.png)
 
-# Tela FAQ
+![FAQ](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Institucional-FAQ/FAQ.png)
 
 Telas desenvolvidas com o intuito de informar e detalhar o sistema ao usuário.
 
 - Wireframes
 
-# Imagem Wireframes
+![Wireframes](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/Wiframes.png)
 
 Desenvolvimento inicial das telas que compõem o sistema.
 
 - Style Guide 
 
-# Imagem Style Guide 
+![Style Guide](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Design/StyleGuide.png) 
 
 Planejamento de paleta de cores, tipografia e elementos visuais utilizados no projeto.
