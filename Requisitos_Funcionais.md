@@ -12,12 +12,6 @@ Diagrama de Casos de Uso. Explica as funcionalidades que o usuário pode acessar
 
 Diagrama de Sequência de Cadastro e Login. Exemplifica os procedimentos necessários para a execução de cadastro e login.
 
-- Perfil
-
-# Diagrama 
-
-Diagrama de Atividade de Perfil. Demonstra de forma detalhada o que acontece quando um usuário decide alterar seu perfil.
-
 - Recuperação de Senha
 
 ![Diagrama de Sequência de Recuperação de Senha](https://github.com/Karen-HerOAcEDucK/fatec-projects-interdisciplinary-3-sem/blob/main/Documenta%C3%A7%C3%A3o/Imagens/Diagrama%20de%20Sequ%C3%AAncia%20Recuperar%20Senha.png)
@@ -33,3 +27,7 @@ Diagrama de Atividade do Histórico. Ilustra as operações realizadas pelo usu�
 - Diagnóstico
 
 O Pré-diagnóstico é fornecido através da utilização de uma API, a qual necessita de informações, que serão previamente fornecidas pelo usuário, para sua execução.
+
+- Perfil
+
+O Perfil é um segmento onde o usuário poderá modificar ou inserir novas informações pessoais de acordo com sua necessidade e nossa disponibilidade.
